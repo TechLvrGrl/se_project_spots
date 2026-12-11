@@ -14,24 +14,23 @@
 <div class="page">
  <header class="header">
   <img src="./images/Spots/logo (1).svg" alt="Spots Logo" class="header__logo">
-</header>
- <main class="content">
+ </header>
+<main class="content">
   <section class="profile page__section">
-  <img 
-  src="./images/Spots/avatar.jpg" 
-  alt="Bessie Colman"
-  class="profile__avatar"
-  />
-  <div class="profile__column">
-    <h1 class="profile__name ">Bessie Colman</h1>
-    <p class="profile__description">Civil Aviator</p>
-    <button type="button" class="profile__edit-button">
-      <img src="./images/Spots/Group 2.svg" alt="Pencil icon" />Edit Profile
-    </button>
-      </div>
+   <img 
+   src="./images/Spots/avatar.jpg" 
+   alt="Bessie Colman"
+   class="profile__avatar"/>
+   <div class="profile__column">
+     <h1 class="profile__name ">Bessie Colman</h1>
+     <p class="profile__description">Civil Aviator</p>
+      <button type="button" class="profile__edit-button">
+       <img src="./images/Spots/Group 2.svg" alt="Pencil icon" />Edit Profile
+      </button>
+   </div>
      <button type="button" class="profile__add-button">
       <img src="./images/Spots/Plus icon.svg" alt="Plus icon" />New Post
-    </button>
+     </button>
   </section>
   <section class="cards page__section">
     <ul class="cards__list">
@@ -55,8 +54,8 @@
       alt="An outdoor cafe" 
       class="card__image"/>     
       <div class="card__content">
-        <h2 class="card__title">An outdoor cafe</h2>
-        <button type="button" class="card__like-button"></button>
+       <h2 class="card__title">An outdoor cafe</h2>
+       <button type="button" class="card__like-button"></button>
       </div>
     </li>
     <li class="card"><img src="./images/Spots/A-very-long-bridge.png" 
@@ -83,10 +82,44 @@
         <button type="button" class="card__like-button"></button>
       </div>
     </li>
-  </ul>
-</section>
- </main>
- <footer class="footer"><p class="footer__text">2023 © Spots</p></footer>
+    </ul>
+  </section>
+</main>
+<footer class="footer"><p class="footer__text">2023 © Spots</p></footer>
+ <div class="modal modal_is-open">
+  <div class="modal__container">
+   <button type="button" class="modal__close-button">X</button>
+    <h2 class="modal__title">Edit Profile</h2>
+     <form class="modal__form">
+      <label for="profile-name-input" class="modal__label">Name
+       <input id="profile-name-input" type="text" class="modal__input" placeholder="Type your name"
+       />
+      </label>
+      <label for="profile-description-input" class="modal__label">Description
+       <input id="profile-description-input" type="text" class="modal__input" placeholder="Type your description"
+       />
+      </label>
+       <button type="submit" class="modal__submit-button">Save</button>
+     </form>
+  </div>
+ </div>
+ <div class="modal modal_is-open">
+  <div class="modal__container">
+   <button type="button" class="modal__close-button">X</button>
+    <h2 class="modal__title">New Post</h2>
+     <form class="modal__form">
+      <label for="card-image-input" class="modal__label">Image link
+       <input id="card-image-input" type="url" class="modal__input" placeholder="Place your picture here"
+       />
+      </label>
+      <label for="card-description-input" class="modal__label">Description
+       <input id="card-description-input" type="text" class="modal__input" placeholder="Type your description"
+       />
+      </label>
+       <button type="submit" class="modal__submit-button">Save</button>
+     </form>
+    </div>
+ </div>
 </div>
 </body>
 </html>
