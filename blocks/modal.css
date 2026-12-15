@@ -2,7 +2,7 @@
 /* TODO - Responsive styles for modals, font 24px */
 
 .modal {
-  visibility: hidden;
+  visibility: visible;
   background-color: #00000080;
   position: fixed;
   top: 0;
